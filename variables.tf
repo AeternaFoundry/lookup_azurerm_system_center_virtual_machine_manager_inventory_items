@@ -22,7 +22,7 @@ EOT
         contains(["Cloud", "VirtualMachine", "VirtualMachineTemplate", "VirtualNetwork"], v.inventory_type)
       )
     ])
-    error_message = "must be one of: Cloud, VirtualMachine, VirtualMachineTemplate, VirtualNetwork"
+    error_message = "must be one of: \"Cloud\", \"VirtualMachine\", \"VirtualMachineTemplate\", \"VirtualNetwork\""
   }
   # Note: 2 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
